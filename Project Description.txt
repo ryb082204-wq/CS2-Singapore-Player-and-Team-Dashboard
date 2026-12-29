@@ -1,0 +1,60 @@
+Project Objective :
+
+The main objective was to develop an interactive Power BI dashboard analyzing professional Counter-Strike 2 player and team performance during the 2026 Singapore Major. Utilized the Firecrawl API to scrape and collect accurate player statistics from online sources, transforming raw web data into structured datasets for analysis.
+
+I designed interactive visualizations to evaluate individual player performance, compare competing players, identify team-level trends, and analyze match outcomes through key performance indicators
+
+Key Insights :
+
+Player Performance : In my demo I show an example of the comparison between three players; donk, b1t, and dem0n. While comparing these players I notice that while b1t played significantly more maps, donk still has high fantasy points due to his higher impact through kills and adr. Demon had the lowest fantasy points caused by his low kills, adr, and low maps played. A radar chart was the average data on a scale of 0-100 to have easily readable information for comparisons. It is also accompanied by a bar chart for easier readability.
+
+Team Comparison : The team data compares all maps from the 3 main stages of the Major excluding the playoffs and finals. This was done on purpose to compare all teams fairly and to show how the playoff teams got there. Through my graphs you can deduce that average player rating and kills does not mean a team will be guaranteed playoffs. Legacy had a higher player rating at 11.5 and kills at 77 but did not make the playoffs while G2 had a 11.2 average player rating and 72 kills and made the playoffs.
+
+Key Performance Indicators (KPI):
+
+Player Rating & KDA
+Average Damage per Round (ADR)
+Kill, Death & Assist Statistics
+KAST (Kill, Assist, Survive, Trade) Percentage
+Team Win Rates & Match Outcomes
+Average Rounds Won per Map
+Average Team Kills
+Player Performance & Statistical Comparisons
+Fantasy Points per Series
+
+Skills :
+
+Technical : 
+
+Power BI dashboard development
+Power Query & data transformation
+Data modeling
+DAX & KPI development
+Interactive data visualization
+
+Data Collection : 
+
+Python & API integration
+Firecrawl web scraping
+Data cleaning & preprocessing
+
+Business Analytics : 
+
+Exploratory data analysis
+Performance benchmarking
+Trend & comparative analysis
+Data-driven insights
+
+Tools Used :
+
+Microsoft PowerBI
+Power Query
+Python
+Firecrawl API
+DAX
+
+Sources :
+
+Liquidpedia
+kboom.gg
+Firecrawl API
